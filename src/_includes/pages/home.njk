@@ -1,5 +1,5 @@
 {%- set t = i18n[lang] %}
-{%- set list = (collections | coll("posts", lang)) | sort(false, false, "data.no") %}
+{%- set list = (collections | coll("posts", lang)) | sort(true, false, "data.no") %}
 <h1 class="sr-only">{{ t.allPosts }}</h1>
 {%- if list.length %}
 <div class="post-list">
