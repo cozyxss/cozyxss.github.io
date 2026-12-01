@@ -1,5 +1,5 @@
 ---
-no: 3
+no: 2
 title: "Auto-Changing a Cookie with Burp Match & Replace"
 summary: "While solving a lab I got tired of editing Admin=false in the cookie by hand on every request. Burp's Match and Replace feature does it for me."
 tags: [burp, access control, portswigger]
