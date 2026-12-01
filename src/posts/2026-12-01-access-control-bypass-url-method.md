@@ -4,6 +4,7 @@ title: "Access Control Bypass: URL and Method Based"
 summary: "Two labs where the security check lives in the platform layer in front of the app, not in the app's own code. In both, we slip past that layer and reach the real action on the back-end."
 series: Access Control
 part: 2
+date: 2026-12-01 12:06:00
 tags: [access control, portswigger, privilege escalation, burp]
 ---
 

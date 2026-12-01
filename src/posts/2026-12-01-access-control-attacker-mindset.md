@@ -4,6 +4,7 @@ title: "Reading Access Control Rules Like an Attacker"
 summary: "A defender writes OWASP's access control principles; an attacker reads them. Putting both sides of the same rules next to each other, to close out the access control series."
 series: Access Control
 part: 6
+date: 2026-12-01 12:02:00
 tags: [access control, owasp]
 ---
 

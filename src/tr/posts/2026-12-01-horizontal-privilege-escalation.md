@@ -4,6 +4,7 @@ title: "Horizontal Privilege Escalation"
 summary: "Başka bir kullanıcının kaynağına erişmenin dört yolu: URL'deki id'yi değiştirmek, tahmin edilemeyen GUID'i bir yerden sızdırmak, yönlendirmede sızan veriyi yakalamak ve ifşa olan şifreyle admin'e kadar yükselmek."
 series: Access Control
 part: 3
+date: 2026-12-01 12:05:00
 tags: [access control, portswigger, privilege escalation, idor, burp]
 ---
 
