@@ -1,5 +1,5 @@
 ---
-no: 2
+no: 3
 title: "Burp Match & Replace ile Cookie'yi Otomatik Değiştirmek"
 summary: "Lab çözerken cookie'deki Admin=false değerini her istekte elle değiştirmekten sıkıldım. Burp'ün Match and Replace özelliği bunu benim yerime yapıyor."
 tags: [burp, access control, portswigger]

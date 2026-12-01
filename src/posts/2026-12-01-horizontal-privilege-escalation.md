@@ -4,7 +4,6 @@ title: "Horizontal Privilege Escalation"
 summary: "Four ways to reach another user's resources: changing the id in the URL, leaking an unpredictable GUID from somewhere, catching data that leaks during a redirect, and climbing all the way to admin through a disclosed password."
 series: Access Control
 part: 3
-date: 2026-12-01 12:05:00
 tags: [access control, portswigger, privilege escalation, idor, burp]
 ---
 

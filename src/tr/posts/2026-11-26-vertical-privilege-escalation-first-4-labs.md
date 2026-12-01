@@ -1,5 +1,5 @@
 ---
-no: 3
+no: 2
 title: "Vertical Privilege Escalation: İlk 4 Lab"
 summary: "Access control konusundaki ilk dört vertical privilege escalation lab'inden çıkardığım notlar: gizli admin panelleri, frontend'de yapılan yetki kontrolü ve request üzerinden rol değiştirme."
 series: Access Control

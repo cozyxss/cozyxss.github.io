@@ -4,7 +4,6 @@ title: "Multi-step Processes, Referer and Location Based Access Control"
 summary: "Labs where the access check hangs on the flow of a process or on a request detail the attacker controls (the previous page, the location). In each one we find the weak link in the chain."
 series: Access Control
 part: 5
-date: 2026-12-01 12:03:00
 tags: [access control, portswigger, privilege escalation, burp]
 ---
 

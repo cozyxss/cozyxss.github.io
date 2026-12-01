@@ -4,7 +4,6 @@ title: "Access Control Bypass: URL ve Method Based"
 summary: "Güvenlik kontrolünün uygulama kodunda değil, önündeki platform katmanında yapıldığı iki lab. İkisinde de o katmanı atlatıp arka uçtaki işlemi çalıştırıyoruz."
 series: Access Control
 part: 2
-date: 2026-12-01 12:06:00
 tags: [access control, portswigger, privilege escalation, burp]
 ---
 

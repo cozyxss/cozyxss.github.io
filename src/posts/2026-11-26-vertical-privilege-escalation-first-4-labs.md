@@ -1,5 +1,5 @@
 ---
-no: 3
+no: 2
 title: "Vertical Privilege Escalation: The First 4 Labs"
 summary: "My notes from the first four vertical privilege escalation labs: hidden admin panels, access checks done on the frontend, and changing your role through the request."
 series: Access Control

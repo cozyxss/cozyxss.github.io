@@ -4,7 +4,6 @@ title: "Çok Adımlı Süreçler, Referer ve Location Based Access Control"
 summary: "Erişim kontrolünün sürecin akışına ya da isteğin saldırganın belirlediği bir detayına (bir önceki sayfa, konum) dayandığı lab'ler. Hepsinde zincirin zayıf halkasını buluyoruz."
 series: Access Control
 part: 5
-date: 2026-12-01 12:03:00
 tags: [access control, portswigger, privilege escalation, burp]
 ---
 

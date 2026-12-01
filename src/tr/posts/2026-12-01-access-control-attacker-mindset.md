@@ -4,7 +4,6 @@ title: "Erişim Kontrolünü Saldırgan Gözüyle Okumak"
 summary: "OWASP'ın erişim kontrolü prensiplerini bir savunmacı yazar, bir saldırgan okur. Aynı kuralların iki tarafını yan yana koyduğum, access control serisini kapatan yazı."
 series: Access Control
 part: 6
-date: 2026-12-01 12:02:00
 tags: [access control, owasp]
 ---
 
