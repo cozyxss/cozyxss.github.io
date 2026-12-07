@@ -60,6 +60,7 @@
   <nav class="cat-nav" aria-label="Sections">
     <a href="{{ px }}/" {% if page.url == px + '/' %}aria-current="page"{% endif %}>{{ t.navAll }}</a>
     <a href="{{ px }}/web-vulnerabilities/" {% if (px + '/web-vulnerabilities/') in page.url %}aria-current="page"{% endif %}>{{ t.navVulns }}</a>
+    <a href="{{ px }}/pentest/" {% if (px + '/pentest/') in page.url %}aria-current="page"{% endif %}>{{ t.navPentest }}</a>
     <a href="{{ px }}/burp/" {% if page.url == px + '/burp/' %}aria-current="page"{% endif %}>{{ t.navBurp }}</a>
     <a href="{{ px }}/tags/" {% if page.url == px + '/tags/' %}aria-current="page"{% endif %}>{{ t.navTags }}</a>
     <a href="{{ px }}/about/" {% if page.url == px + '/about/' %}aria-current="page"{% endif %}>{{ t.navAbout }}</a>

@@ -2,7 +2,7 @@
   <div class="bar">
     {%- if post.data.no is defined %}<span class="no">{{ post.data.no | pad }}</span><span class="sl">//</span>{% endif %}
     <time datetime="{{ post.date | isoDate }}">{{ post.date | date(t.locale) }}</time>
-    {%- if post.data.series %}<span class="sl">//</span><a href="{{ t.prefix }}/web-vulnerabilities/{{ post.data.series | slug2 }}/">{{ post.data.series }} {{ post.data.part | pad2 }}</a>{% endif %}
+    {%- if post.data.series %}{% set sbase = "/pentest" if post.data.section == "pentest" else "/web-vulnerabilities" %}<span class="sl">//</span><a href="{{ t.prefix }}{{ sbase }}/{{ post.data.series | slug2 }}/">{{ post.data.series }} {{ post.data.part | pad2 }}</a>{% endif %}
   </div>
   <div class="card-inner{% if post.data.cover %} has-cover{% endif %}">
     {%- if post.data.cover %}

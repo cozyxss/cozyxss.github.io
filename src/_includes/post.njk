@@ -12,7 +12,7 @@ layout: base.njk
       {%- if no is defined %}<span class="no">{{ no | pad }}</span><span class="sl">//</span>{% endif %}
       <time datetime="{{ page.date | isoDate }}">{{ page.date | date(t.locale) }}</time>
       <span class="sl">//</span><span>{{ content | readTime }} {{ t.minRead }}</span>
-      {%- if series %}<span class="sl">//</span><a href="{{ px }}/web-vulnerabilities/{{ series | slug2 }}/">{{ series }} {{ part | pad2 }}</a>{% endif %}
+      {%- if series %}{% set sbase = "/pentest" if section == "pentest" else "/web-vulnerabilities" %}<span class="sl">//</span><a href="{{ px }}{{ sbase }}/{{ series | slug2 }}/">{{ series }} {{ part | pad2 }}</a>{% endif %}
     </div>
     <h1>{{ title }}</h1>
     {%- if summary %}<p class="post-lede"><span class="prompt">&gt;</span> {{ summary }}</p>{% endif %}

@@ -3,4 +3,5 @@ layout: base.njk
 permalink: "/web-vulnerabilities/"
 title: web vulnerabilities
 ---
-{% include "pages/vulns.njk" %}
+{%- set collName = "seriesList" %}{%- set secBase = "/web-vulnerabilities" %}{%- set secKind = "vulns" %}
+{% include "pages/series-landing.njk" %}

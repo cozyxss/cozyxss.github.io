@@ -49,18 +49,23 @@ export default function (eleventyConfig) {
       return [...map.values()].sort((a, b) => a.name.localeCompare(b.name));
     });
 
-    // Web vulnerability series: [{ name, slug, posts }], posts in part order (00, 01, ...)
-    eleventyConfig.addCollection("seriesList" + sfx, (api) => {
+    // Series grouped by section: [{ name, slug, posts }], posts in part order (00, 01, ...)
+    // A post's section defaults to "web-vulns" when not set.
+    const seriesFor = (api, section) => {
       const map = new Map();
       for (const p of live(api, lang)) {
         const s = p.data.series;
-        if (!s) continue;
+        if (!s || (p.data.section || "web-vulns") !== section) continue;
         if (!map.has(s)) map.set(s, { name: s, slug: slug(s), posts: [] });
         map.get(s).posts.push(p);
       }
       for (const v of map.values()) v.posts.sort((a, b) => (a.data.part ?? 0) - (b.data.part ?? 0));
       return [...map.values()];
-    });
+    };
+    // web vulns section (PortSwigger-style vuln-type series)
+    eleventyConfig.addCollection("seriesList" + sfx, (api) => seriesFor(api, "web-vulns"));
+    // pentest section (TryHackMe path modules)
+    eleventyConfig.addCollection("pentestList" + sfx, (api) => seriesFor(api, "pentest"));
 
     // Burp notes: posts tagged "burp", newest first
     eleventyConfig.addCollection("burp" + sfx, (api) =>
