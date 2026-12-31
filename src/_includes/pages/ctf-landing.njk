@@ -1,0 +1,13 @@
+{%- set t = i18n[lang] %}
+<h1 class="list-title">{{ t.ctfTitle }}</h1>
+<p class="tagline section-intro"><span class="prompt">&gt;</span> {{ t.ctfIntro }}</p>
+{%- set list = collections | coll("ctf", lang) %}
+{%- if list.length %}
+<div class="post-list">
+{%- for post in list %}
+{% include "postcard.njk" %}
+{%- endfor %}
+</div>
+{%- else %}
+<p class="muted">{{ t.noPosts }}</p>
+{%- endif %}

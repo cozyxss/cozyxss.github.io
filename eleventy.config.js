@@ -67,6 +67,11 @@ export default function (eleventyConfig) {
     // pentest section (TryHackMe path modules)
     eleventyConfig.addCollection("pentestList" + sfx, (api) => seriesFor(api, "pentest"));
 
+    // ctf section: standalone CTF write-ups, newest first
+    eleventyConfig.addCollection("ctf" + sfx, (api) =>
+      live(api, lang).filter((p) => p.data.section === "ctf").reverse()
+    );
+
     // Burp notes: posts tagged "burp", newest first
     eleventyConfig.addCollection("burp" + sfx, (api) =>
       live(api, lang).filter((p) => (p.data.tags || []).includes("burp")).reverse()
